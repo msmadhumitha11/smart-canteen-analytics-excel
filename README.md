@@ -109,7 +109,7 @@ The Excel dashboard provides a visual overview of canteen performance, highlight
 
 ### Dashboard
 
-![Smart Canteen Analytics Dashboard](Screenshot/https://github.com/msmadhumitha11/smart-canteen-analytics-excel/blob/main/Screenshot/01_Dashboard.png.png)
+![Smart Canteen Analytics Dashboard](/https://github.com/msmadhumitha11/smart-canteen-analytics-excel/blob/main/Screenshot/01_Dashboard.png)
 
 ### Key Insights & Recommendations
 

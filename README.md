@@ -109,13 +109,13 @@ The Excel dashboard provides a visual overview of canteen performance, highlight
 
 ### Dashboard
 
-![Smart Canteen Analytics Dashboard](Screenshots/Dashboard.png)
+![Smart Canteen Analytics Dashboard](Screenshots/01_Dashboard.png)
 
 ### Key Insights & Recommendations
 
 The insights worksheet summarizes important findings and provides actionable recommendations for improving food preparation planning and reducing waste.
 
-![Smart Canteen Analytics Insights](Screenshots/Insights.png)
+![Smart Canteen Analytics Insights](Screenshots/02_Insights.png)
 
 ## 10. Tools & Techniques Used
 

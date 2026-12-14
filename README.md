@@ -105,14 +105,17 @@ Based on the sample dataset, the following findings were identified:
 
 ## 9. Dashboard Preview
 
-The interactive Excel dashboard summarizes canteen performance through key metrics and visual analysis.
+The Excel dashboard provides a visual overview of canteen performance, highlighting key metrics related to food sales, revenue generation, and food waste.
 
-It provides an overview of:
-- Food preparation and sales.
-- Revenue by food item.
-- Leftover food quantities.
-- Food waste costs.
-- Overall sell-through performance.
+### Dashboard
+
+![Smart Canteen Analytics Dashboard](Screenshots/Dashboard.png)
+
+### Key Insights & Recommendations
+
+The insights worksheet summarizes important findings and provides actionable recommendations for improving food preparation planning and reducing waste.
+
+![Smart Canteen Analytics Insights](Screenshots/Insights.png)
 
 ## 10. Tools & Techniques Used
 
